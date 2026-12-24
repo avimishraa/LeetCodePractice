@@ -196,6 +196,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/avimishraa/LeetCodePractice/tree/main/0070-climbing-stairs/) | Easy |
+| [0319-bulb-switcher](https://github.com/avimishraa/LeetCodePractice/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/avimishraa/LeetCodePractice/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/avimishraa/LeetCodePractice/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0509-fibonacci-number](https://github.com/avimishraa/LeetCodePractice/tree/main/0509-fibonacci-number/) | Easy |
@@ -467,4 +468,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/avimishraa/LeetCodePractice/tree/master/1201-ugly-number-iii) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/avimishraa/LeetCodePractice/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
