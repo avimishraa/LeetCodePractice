@@ -183,6 +183,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/avimishraa/LeetCodePractice/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3886-sum-of-sortable-integers](https://github.com/avimishraa/LeetCodePractice/tree/main/3886-sum-of-sortable-integers/) | Hard |
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/avimishraa/LeetCodePractice/tree/main/3942-minimum-operations-to-sort-a-permutation/) | Medium |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/avimishraa/LeetCodePractice/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -359,6 +360,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1004-max-consecutive-ones-iii](https://github.com/avimishraa/LeetCodePractice/tree/master/1004-max-consecutive-ones-iii) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/avimishraa/LeetCodePractice/tree/main/1658-minimum-operations-to-reduce-x-to-zero/) | Medium |
 | [2256-minimum-average-difference](https://github.com/avimishraa/LeetCodePractice/tree/master/2256-minimum-average-difference) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/avimishraa/LeetCodePractice/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Enumeration
 |  |
 | ------- |
